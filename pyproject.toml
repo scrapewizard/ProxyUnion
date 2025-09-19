@@ -1,0 +1,22 @@
+[project]
+name = "proxyunion"
+version = "0.1.0"
+description = "Unified request builder for multiple web scraping proxy APIs"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{name = "ProxyUnion Maintainers"}]
+license = {text = "MIT"}
+dependencies = [
+    "requests>=2.28",
+]
+
+[project.scripts]
+proxyunion-parameter-sweep = "proxyunion.testing.parameter_sweep:main"
+proxyunion-provider-comparison = "proxyunion.testing.provider_comparison:main"
+
+[project.urls]
+Homepage = "https://example.com/proxyunion"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
