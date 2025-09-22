@@ -32,9 +32,6 @@ ProxyUnion also speaks the language of the following services, with deeper integ
 
 ## Installation
 
-```bash
-pip install proxyunion
-```
 
 ## Basic usage
 
